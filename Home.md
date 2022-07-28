@@ -7,4 +7,5 @@ this  web application has some facilities for the user
 - user can also download the stocks p/l statement in excel and txt format.
 
 
+![portfolio management ](https://user-images.githubusercontent.com/110088830/181611523-a534ad83-8ac5-4509-9b28-6845f27f86c3.png)
 
